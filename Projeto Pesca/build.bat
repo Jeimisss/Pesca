@@ -12,11 +12,11 @@ pip install pyinstaller Pillow
 echo.
 echo 2. Transformando em executavel...
 :: --noconfirm = sobrescreve builds anteriores sem perguntar
-:: --onedir = cria uma pasta com os arquivos (melhor performance e menos chance de ser barrado por Antivirus do que --onefile)
+:: --onefile = cria um unico arquivo .exe (pode demorar um pouco mais pra abrir)
 :: --windowed = esconde a tela preta do prompt (CMD) atras da interface
 :: --collect-all customtkinter = garante que os temas visuais azuis/escuros sejam empacotados
 :: --name = o nome do arquivo final
-pyinstaller --noconfirm --onedir --windowed --collect-all customtkinter --name "WoWFishingBot" main.py
+pyinstaller --noconfirm --onefile --windowed --collect-all customtkinter --name "WoWFishingBot" main.py
 
 echo.
 echo ========================================================
